@@ -1,0 +1,116 @@
+/* Restaurant Menu Card Styles */
+
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #DEDFE2; /* Light grey background */
+    color: #2C231D; /* Dark brown text */
+    line-height: 1.6;
+}
+
+.menu-card {
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: #DEDFE2; /* Light grey background */
+    padding: 40px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+.menu-header {
+    text-align: center;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #D99744; /* Gold accent */
+    padding-bottom: 20px;
+}
+
+.menu-header h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin: 0;
+    color: #651302; /* Deep burgundy */
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.menu-header p {
+    font-size: 1.2rem;
+    color: #BABCC2; /* Soft grey */
+    margin: 10px 0 0 0;
+    font-weight: 500;
+}
+
+.menu-section {
+    margin-bottom: 40px;
+}
+
+.category-title {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #D9510A; /* Bright orange accent */
+    margin-bottom: 20px;
+    border-bottom: 1px solid #D99744; /* Gold accent */
+    padding-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.dish-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+    padding: 15px 0;
+    border-bottom: 1px solid #BABCC2; /* Soft grey divider */
+}
+
+.dish-item:last-child {
+    border-bottom: none;
+}
+
+.dish-info h3 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin: 0 0 5px 0;
+    color: #2C231D; /* Dark brown */
+}
+
+.dish-info p {
+    font-size: 1rem;
+    color: #BABCC2; /* Soft grey */
+    margin: 0;
+    font-weight: 400;
+}
+
+.price {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #D9510A; /* Bright orange */
+    align-self: flex-start;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .menu-card {
+        margin: 10px;
+        padding: 20px;
+    }
+    
+    .menu-header h1 {
+        font-size: 2.5rem;
+    }
+    
+    .category-title {
+        font-size: 1.5rem;
+    }
+    
+    .dish-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .price {
+        align-self: flex-end;
+        margin-top: 10px;
+    }
+}
